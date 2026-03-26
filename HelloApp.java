@@ -2,15 +2,11 @@ public class HelloApp {
 
     public static void main(String[] args) {
 
-        // Check if user provided an argument
-        if (args.length > 0) {
-            String name = args[0];
-            System.out.println("Hello, " + name + "!");
-        } else {
-            // Default message if no argument is given
-            System.out.println("Hello, World!");
-        }
+        // Using ternary operator to assign name
+        String name = (args.length > 0) ? args[0] : "World";
 
+        // Print greeting
+        System.out.println("Hello, " + name + "!");
     }
 
 }
